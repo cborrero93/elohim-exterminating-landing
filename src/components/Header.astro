@@ -1,0 +1,87 @@
+---
+import { Phone, Menu, X } from '@lucide/astro';
+---
+
+<header class="bg-white/95 backdrop-blur-sm shadow-sm border-b border-gray-100 fixed w-full top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center py-4">
+      <!-- Logo -->
+      <div class="flex items-center">
+        <a href="/" class="flex items-center">
+          <img 
+            src="/assets/logos/elohim_logo_1.png" 
+            alt="Elohim Exterminating Logo" 
+            class="h-12 md:h-16 w-auto"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+      </div>
+      
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="#inicio" class="text-text hover:text-accent font-medium hover:text-lg transition-all duration-300">Inicio</a>
+        <a href="#servicios" class="text-text hover:text-accent font-medium hover:text-lg transition-all duration-300">Servicios</a>
+        <a href="#proceso" class="text-text hover:text-accent font-medium hover:text-lg transition-all duration-300">Proceso</a>
+        <a href="#cobertura" class="text-text hover:text-accent font-medium hover:text-lg transition-all duration-300">Cobertura</a>
+        <a href="#testimonios" class="text-text hover:text-accent font-medium hover:text-lg transition-all duration-300">Testimonios</a>
+      </nav>
+      
+      <!-- Contact Button - Desktop -->
+      <div class="hidden md:flex items-center">
+        <a href="#contacto" class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg font-semibold transition-all shadow-lg flex items-center gap-2">
+          <Phone class="w-4 h-4" />
+          <span>787-300-1039</span>
+        </a>
+      </div>
+      
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-button" class="md:hidden p-2 text-primary">
+        <Menu id="menu-icon" class="w-8 h-8" />
+        <X id="close-icon" class="w-8 h-8 hidden" />
+      </button>
+    </div>
+    
+    <!-- Mobile Navigation -->
+    <nav id="mobile-menu" class="md:hidden hidden pb-4">
+      <div class="flex flex-col space-y-4">
+        <a href="#inicio" class="text-primary hover:text-primary transition-colors font-semibold py-2 border-b border-gray-100">Inicio</a>
+        <a href="#servicios" class="text-primary hover:text-primary transition-colors font-semibold py-2 border-b border-gray-100">Servicios</a>
+        <a href="#proceso" class="text-primary hover:text-primary transition-colors font-semibold py-2 border-b border-gray-100">Proceso</a>
+        <a href="#cobertura" class="text-primary hover:text-primary transition-colors font-semibold py-2 border-b border-gray-100">Cobertura</a>
+        <a href="#testimonios" class="text-primary hover:text-primary transition-colors font-semibold py-2 border-b border-gray-100">Testimonios</a>
+        <div class="flex flex-col space-y-2 pt-4 border-t border-gray-200">
+          <a href="#contacto" class="bg-accent hover:bg-accent/90 text-primary px-6 py-3 rounded-lgfont-bold transition-all w-full text-center flex items-center justify-center gap-2">
+            <Phone class="w-5 h-5" />
+            <span>787-300-1039</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+    
+    mobileMenuButton?.addEventListener('click', function() {
+      mobileMenu?.classList.toggle('hidden');
+      menuIcon?.classList.toggle('hidden');
+      closeIcon?.classList.toggle('hidden');
+    });
+    
+    // Close mobile menu when clicking on links
+    const mobileLinks = mobileMenu?.querySelectorAll('a');
+    mobileLinks?.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu?.classList.add('hidden');
+        menuIcon?.classList.remove('hidden');
+        closeIcon?.classList.add('hidden');
+      });
+    });
+  });
+</script>

@@ -1,0 +1,75 @@
+---
+const pests = [
+  {
+    name: "Termitas (Comején)",
+    desc: "Nuestra especialidad principal. Protege la estructura de tu propiedad.",
+    image: "/assets/pests/termite.jpg",
+    featured: true
+  },
+  { 
+    name: "Cucarachas", 
+    desc: "Eliminación total de nidos y prevención.", 
+    image: "/assets/pests/roach-2.jpg"
+  },
+  { 
+    name: "Roedores", 
+    desc: "Control seguro y efectivo de ratas y ratones.", 
+    image: "/assets/pests/mice-2.jpg"
+  },
+  { 
+    name: "Hormigas", 
+    desc: "Tratamiento para interiores y exteriores.", 
+    image: "/assets/pests/ants-2.jpg"
+  },
+  { 
+    name: "Mosquitos", 
+    desc: "Fumigación para áreas verdes y estancadas.", 
+    image: "/assets/pests/mosquito-2.jpg"
+  },
+  { 
+    name: "Pulgas y Garrapatas", 
+    desc: "Protege a tus mascotas y familia.", 
+    image: "/assets/pests/tick.png"
+  },
+];
+---
+
+<section id="servicios" class="py-20 bg-secondary/30">
+  <div class="container mx-auto px-4 md:px-6">
+    <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">PLAGAS QUE ELIMINAMOS</h2>
+      <p class="text-gray-600">Soluciones integrales para cualquier tipo de infestación.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {pests.map((pest, index) => (
+        <div class={`bg-white rounded-lg p-8 shadow-lg hover:shadow-xl transition-all hover:-translate-y-1 reveal ${pest.featured ? 'border-2 border-accent relative overflow-hidden' : ''}`} style={`transition-delay: ${index * 100}ms;`}>
+          {pest.featured && (
+            <div class="absolute top-0 right-0 bg-accent text-primary text-xs font-bold px-3 py-1 rounded-bl-lg">
+              ESPECIALIDAD
+            </div>
+          )}
+          <div class="w-16 h-16 rounded-full overflow-hidden flex items-center justify-center mb-6 border-2 border-primary/10 bg-white shadow-sm">
+            <img 
+              src={pest.image} 
+              alt={`Control de ${pest.name}`}
+              class="w-full h-full object-cover"
+              loading="lazy"
+            />
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-primary">{pest.name}</h3>
+          <p class="text-gray-600 mb-6">{pest.desc}</p>
+          <a href="#contacto" class="text-sm font-bold text-accent hover:text-primary transition-colors flex items-center gap-1">
+            Solicitar Servicio <span>&rarr;</span>
+          </a>
+        </div>
+      ))}
+    </div>
+
+    <div class="text-center mt-12 reveal">
+      <p class="text-lg font-medium text-primary bg-white inline-block px-6 py-3 rounded-full shadow-sm">
+        "Una plaga o cien. El resultado es el mismo: <span class="text-accent font-bold">eliminación.</span>"
+      </p>
+    </div>
+  </div>
+</section>

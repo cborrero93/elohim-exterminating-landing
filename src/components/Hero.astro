@@ -1,0 +1,41 @@
+---
+import TextType from './TextType.tsx';
+---
+
+<section id="inicio" class="relative pt-50 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-cover bg-center bg-no-repeat" style="background-image: url('/assets/personal/hero_image.jpeg');">
+  <!-- Horizontal gradient overlay - left (dark) to right (transparent) -->
+  <div class="absolute inset-0 bg-linear-to-r from-black/80 via-black/50 to-transparent z-0"></div>
+  
+  <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+    <div class="max-w-2xl text-left pl-4 md:pl-8">
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-0 text-white reveal drop-shadow-2xl" style="transition-delay: 100ms;">
+        Protege tu Hogar y Negocio con Soluciones
+      </h1>
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 text-white reveal drop-shadow-2xl" style="transition-delay: 100ms;">
+        <class class="text-accent">
+          <TextType 
+          client:idle
+          text={["Profesionales", "Confiables", "Efectivas", "Garantizadas"]}
+          typingSpeed={100}
+          deletingSpeed={30}
+          pauseDuration={2500}
+          showCursor={false}
+          loop={true}
+          className="text-accent drop-shadow-2xl"
+        /></class>
+      </h1>
+      <p class="text-lg md:text-xl text-gray-100 mb-10 max-w-2xl reveal drop-shadow-lg" style="transition-delay: 200ms;">
+        En Elohim Exterminating transformamos y mantenemos tu propiedad en un espacio seguro, limpio y protegido.
+      </p>
+      
+      <div class="flex flex-col sm:flex-row gap-4 mb-12 reveal" style="transition-delay: 300ms;">
+        <a href="#contacto" class="bg-accent hover:bg-accent/90 text-primary text-lg px-8 py-4 rounded-lg font-bold shadow-2xl transition-transform hover:-translate-y-1 hover:shadow-accent/50">
+          Solicita Tu Inspección
+        </a>
+        <a href="#servicios" class="bg-white/10 backdrop-blur-md border-2 border-white/50 text-white hover:bg-white/20 text-lg px-8 py-4 rounded-lg font-bold transition-all shadow-xl">
+          Ver Servicios
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

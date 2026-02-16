@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #54201e;
+  --color-accent: #dcc57e;
+  --color-secondary: #c5cdd3;
+  --color-background: #ffffff;
+  --color-text: #242424;
+  --font-sans: Inter, Montserrat, sans-serif;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold text-primary;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Smooth reveal animation classes */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}

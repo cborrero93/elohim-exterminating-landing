@@ -1,0 +1,26 @@
+---
+import { Quote } from 'lucide-react';
+
+const testimonials = [
+  { text: "Muy buen servicio. Utilizan productos de alta calidad y el personal es muy amable.", author: "Cliente Satisfecho" },
+  { text: "Resolvieron mi problema de comején rápido. La garantía me da mucha tranquilidad.", author: "María G." },
+  { text: "Excelente atención para mi negocio. Siempre puntuales.", author: "Dueño de Food Truck" },
+  { text: "Los recomiendo al 100%. Profesionales y efectivos.", author: "Roberto L." },
+];
+---
+
+<section id="testimonios" class="py-20 bg-gray-50">
+  <div class="container mx-auto px-4 md:px-6">
+    <h2 class="text-3xl font-bold text-center mb-12 reveal">LO QUE DICEN NUESTROS CLIENTES</h2>
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      {testimonials.map((t, i) => (
+        <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-accent reveal" style={`transition-delay: ${i * 100}ms;`}>
+          <Quote className="w-8 h-8 text-accent/50 mb-4" />
+          <p class="text-gray-600 mb-6 italic">"{t.text}"</p>
+          <div class="font-bold text-primary">— {t.author}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

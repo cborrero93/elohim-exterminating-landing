@@ -1,0 +1,63 @@
+---
+import { Facebook, Instagram, Phone, Mail } from 'lucide-react';
+---
+
+<footer id="contacto" class="bg-primary text-white pt-20 pb-10">
+  <div class="container mx-auto px-4 md:px-6">
+    <div class="grid md:grid-cols-1 lg:grid-cols-3 xl:grid-cols-4 gap-8 mb-16">
+      <div class="col-span-1 lg:col-span-2">
+        <a href="/" class="text-3xl font-bold text-white tracking-tighter mb-6 inline-block">
+          <img 
+            src="/assets/logos/elohim_logo_white.png" 
+            alt="Elohim Exterminating Logo" 
+            class="h-24 md:h-36 w-auto"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+        <p class="text-gray-200 max-w-sm mb-8">
+          Transformando propiedades en espacios seguros y limpios. Tu tranquilidad es nuestra prioridad.
+        </p>
+        <div class="flex gap-4">
+          <a href="https://www.facebook.com/profile.php?id=61558005818535" class="bg-white/10 p-3 rounded-full hover:bg-accent hover:text-primary transition-all">
+            <Facebook className="w-5 h-5" />
+          </a>
+          <a href="https://www.instagram.com/elohim_exterminating/" class="bg-white/10 p-3 rounded-full hover:bg-accent hover:text-primary transition-all">
+            <Instagram className="w-5 h-5" />
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-lg mb-6 text-accent">Contacto</h4>
+        <ul class="space-y-4">
+          <li class="flex items-center gap-3">
+            <Phone className="w-6 h-6 text-accent" />
+            <a href="tel:7873001039" class="hover:text-accent transition-colors">787-300-1039</a>
+          </li>
+          <li class="flex items-center gap-3">
+            <Mail className="w-6 h-6 text-accent" />
+            <a href="mailto:elohimexterminating@gmail.com" class="hover:text-accent transition-colors">elohimexterminating@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-lg mb-6 text-accent">Enlaces</h4>
+        <ul class="space-y-2 text-white ">
+          <li><a href="#inicio" class="hover:text-accent transition-colors">Inicio</a></li>
+          <li><a href="#servicios" class="hover:text-accent transition-colors">Servicios</a></li>
+          <li><a href="#cobertura" class="hover:text-accent transition-colors">Cobertura</a></li>
+          <li><a href="#testimonios" class="hover:text-accent transition-colors">Testimonios</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 pt-8 text-center">
+      <h3 class="text-2xl font-bold text-white mb-8">"DONDE HAY PLAGAS, ELOHIM EXTERMINATING PONE FIN."</h3>
+      <p class="text-sm text-white">
+        &copy; {new Date().getFullYear()} Elohim Exterminating. Todos los derechos reservados.
+      </p>
+    </div>
+  </div>
+</footer>

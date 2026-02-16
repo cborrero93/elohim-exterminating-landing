@@ -1,0 +1,72 @@
+---
+import { MapPin, Clock, CreditCard, ShieldCheck, CheckCircle2 } from 'lucide-react';
+---
+
+<section id="cobertura" class="py-20 bg-white">
+  <div class="container mx-auto px-4 md:px-6">
+    <div class="grid lg:grid-cols-2 gap-12">
+      <!-- Info Grid -->
+      <div class="grid sm:grid-cols-2 gap-6 reveal">
+        <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-accent">
+          <div class="flex items-center gap-3 mb-4">
+            <MapPin className="w-6 h-6 text-primary" />
+            <h3 class="font-bold text-lg">Área de Servicio</h3>
+          </div>
+          <p class="text-gray-600">Área metropolitana y pueblos limítrofes.</p>
+        </div>
+        
+        <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-accent">
+          <div class="flex items-center gap-3 mb-4">
+            <Clock className="w-6 h-6 text-primary" />
+            <h3 class="font-bold text-lg">Horarios</h3>
+          </div>
+          <p class="text-gray-600">Lunes a Sábado</p>
+          <p class="text-gray-600 font-medium">8:00 a.m. – 7:00 p.m.</p>
+        </div>
+
+        <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-accent">
+          <div class="flex items-center gap-3 mb-4">
+            <CreditCard className="w-6 h-6 text-primary" />
+            <h3 class="font-bold text-lg">Métodos de Pago</h3>
+          </div>
+          <div class=" text-gray-600">
+            <span class="flex items-center gap-1 text-sm"><CheckCircle2 className="w-4 h-4 text-green-500" /> ATH Móvil</span>
+            <span class="flex items-center gap-1 text-sm"><CheckCircle2 className="w-4 h-4 text-green-500" /> Efectivo</span>
+            <span class="flex items-center gap-1 text-sm"><CheckCircle2 className="w-4 h-4 text-green-500" /> Cheque</span>
+          </div>
+        </div>
+
+        <div class="bg-primary text-white p-6 rounded-lg shadow-lg transform sm:scale-105">
+          <div class="flex items-center gap-3 mb-4">
+            <ShieldCheck className="w-8 h-8 text-accent" />
+            <h3 class="font-bold text-lg">Garantía</h3>
+          </div>
+          <p class="text-gray-200">Ofrecemos <span class="text-accent font-bold">garantía por escrito</span> en nuestro servicio de termitas.</p>
+        </div>
+      </div>
+
+      <!-- Properties Type -->
+      <div class="bg-secondary/20 p-8 rounded-2xl reveal" style="transition-delay: 200ms;">
+        <h3 class="text-2xl font-bold mb-6">CONTROL DE PLAGAS PARA TODO TIPO DE PROPIEDADES</h3>
+        
+        <ul class="space-y-4 mb-8">
+          {['Residencias', 'Égidas', 'Food Trucks', 'Almacenes', 'Alojamientos Turísticos'].map(item => (
+            <li class="flex items-center gap-3 bg-white p-3 rounded-lg shadow-sm">
+              <div class="bg-accent/20 p-1 rounded">
+                <CheckCircle2 className="w-5 h-5 text-primary" />
+              </div>
+              <span class="font-medium text-gray-700">{item}</span>
+            </li>
+          ))}
+        </ul>
+
+        <div class="p-4">
+          <div class="text-center">
+            <h4 class="font-bold text-primary text-sm uppercase mb-1">Protege tu Negocio</h4>
+            <p class="text-primary text-sm">Evita multas y cierres por incumplimiento sanitario.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
