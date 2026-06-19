@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "agencia-e2ea4"
+  },
+  "targets": {
+    "agencia-e2ea4": {
+      "hosting": {
+        "elohim": [
+          "elohim-exterminating"
+        ]
+      }
+    }
+  }
+}
